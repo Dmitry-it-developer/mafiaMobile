@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111A31"/><stop offset="1" stop-color="#090D19"/></linearGradient>
+      <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#6D43D8"/></linearGradient>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE6A3"/><stop offset="1" stop-color="#D69D43"/></linearGradient>
+      <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter>
+    </defs>
+    <rect width="390" height="844" fill="url(#bg)"/>
+    <circle cx="345" cy="90" r="115" fill="#6D43D8" opacity=".10"/>
+    <circle cx="15" cy="660" r="145" fill="#EC4899" opacity=".045"/>
+    <text x="24" y="28" fill="#7E8AA5" font-size="10" font-family="Inter,Arial" letter-spacing="1.6">MAFIA MOBILE</text><circle cx="195" cy="350" r="100" fill="#8B5CF6" opacity=".12" filter="url(#shadow)"/><circle cx="195" cy="350" r="75" fill="none" stroke="#8B5CF6" stroke-width="1.5" opacity=".5"/><path d="M195 290 L236 315 L236 365 Q236 405 195 426 Q154 405 154 365 L154 315 Z" fill="url(#accent)"/><text x="195" y="370" fill="#F7F7FB" font-size="48" font-weight="700" text-anchor="middle" font-family="Arial">M</text><text x="195" y="500" fill="#F7F7FB" font-size="32" font-weight="800" text-anchor="middle" font-family="Arial">МАФИЯ</text><text x="195" y="530" fill="#A7B0C5" font-size="14" font-weight="400" text-anchor="middle" font-family="Arial">Игра начинается здесь</text><circle cx="176" cy="610" r="4" fill="#A78BFA"/><circle cx="195" cy="610" r="4" fill="#A78BFA" opacity=".6"/><circle cx="214" cy="610" r="4" fill="#A78BFA" opacity=".3"/></svg>

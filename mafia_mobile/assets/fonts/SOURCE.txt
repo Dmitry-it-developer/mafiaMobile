@@ -1,0 +1,5 @@
+Inter 4.1 static TTF
+https://github.com/rsms/inter/releases/tag/v4.1
+Files: extras/ttf/Inter-Regular.ttf, Inter-SemiBold.ttf, Inter-Bold.ttf, Inter-ExtraBold.ttf
+License: SIL Open Font License 1.1 (OFL.txt)
+Cyrillic included in the official static cuts.

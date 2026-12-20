@@ -79,6 +79,7 @@ export function ScreenBackground({
           ]}
           keyboardShouldPersistTaps="handled"
           showsVerticalScrollIndicator={false}
+          removeClippedSubviews={false}
         >
           {children}
         </ScrollView>
@@ -102,6 +103,7 @@ export function ScreenBackground({
   return (
     <View style={styles.root}>
       <LinearGradient
+        pointerEvents="none"
         colors={[...bgGradient]}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 1 }}
@@ -126,15 +128,21 @@ export function ScreenBackground({
 const styles = StyleSheet.create({
   root: {
     flex: 1,
+    minHeight: 0,
     width: '100%',
     overflow: SCREEN_CLIP_OVERFLOW,
     backgroundColor: colors.bgEnd,
   },
+  // minHeight: 0 lets the scroll region shrink below its content.
+  // Without it Yoga keeps the list at full height, the footer is pushed
+  // past the phone screen, and overflow:hidden clips the role and vote actions.
   flex: {
     flex: 1,
+    minHeight: 0,
   },
   column: {
     flex: 1,
+    minHeight: 0,
     width: '100%',
     maxWidth: layout.maxWidth,
     alignSelf: 'center',
@@ -144,6 +152,7 @@ const styles = StyleSheet.create({
     flexGrow: 1,
   },
   footer: {
+    flexShrink: 0,
     paddingHorizontal: space.gutter,
     gap: space.sm,
   },

@@ -1,6 +1,6 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { AppText, Avatar, colors, formatPlayerName, layout } from '../../ui';
+import { AppText, Avatar, colors, formatPlayerName, hitSlop, layout } from '../../ui';
 import { shortRoleLabel } from './copy';
 import type { GameRosterRowProps } from './types';
 
@@ -61,6 +61,7 @@ export function GameRosterRow({
     <Pressable
       onPress={onPress}
       disabled={disabled}
+      hitSlop={hitSlop}
       accessibilityRole="button"
       accessibilityLabel={accessibilityLabel ?? `${trailing ?? 'Выбрать'} ${name}`}
       accessibilityState={{ disabled, selected }}

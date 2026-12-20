@@ -166,6 +166,7 @@ export default function App() {
 const styles = StyleSheet.create({
   root: {
     flex: 1,
+    minHeight: 0,
     width: '100%',
     overflow: 'hidden',
     backgroundColor: '#090D19',

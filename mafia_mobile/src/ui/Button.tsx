@@ -72,12 +72,12 @@ const styles = StyleSheet.create({
   base: {
     minHeight: layout.buttonHeight,
     borderRadius: layout.radiusMd,
-    overflow: 'hidden',
   },
   gradient: {
     minHeight: layout.buttonHeight,
     borderRadius: layout.radiusMd,
     justifyContent: 'center',
+    overflow: 'hidden',
   },
   secondary: {
     backgroundColor: colors.surfaceAlt,

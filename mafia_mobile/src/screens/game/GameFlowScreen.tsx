@@ -77,6 +77,7 @@ export function GameFlowScreen({ onHome }: GameFlowScreenProps) {
 const styles = StyleSheet.create({
   root: {
     flex: 1,
+    minHeight: 0,
   },
   overlay: {
     ...StyleSheet.absoluteFill,
